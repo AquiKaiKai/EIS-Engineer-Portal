@@ -1,0 +1,301 @@
+.section-title {
+  font-family: var(--eis-font-display);
+  font-size: 20px;
+  line-height: 1.2;
+  font-weight: 700;
+}
+
+.home > .kicker,
+.home .section-title + .kicker {
+  color: #9eb6d4;
+}
+
+.stat-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.stat {
+  min-height: 72px;
+  padding: 10px 8px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  background: #0c2a56;
+  color: #fff;
+  cursor: pointer;
+  text-align: left;
+}
+
+.stat strong {
+  display: block;
+  font-family: var(--eis-font-display);
+  font-size: 22px;
+  line-height: 1.1;
+}
+
+.stat span {
+  display: block;
+  margin-top: 4px;
+  color: #b7c4d6;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+button.stat,
+button.job-card,
+button.verify-banner {
+  font: inherit;
+}
+
+button.verify-banner {
+  border: 0;
+}
+
+.job-card {
+  width: 100%;
+  text-align: left;
+  color: inherit;
+  cursor: pointer;
+}
+
+.job-card h2 {
+  margin: 6px 0 4px;
+}
+
+.score {
+  min-width: 36px;
+  height: 36px;
+  padding: 0 8px;
+  border-radius: 999px;
+  display: inline-grid;
+  place-items: center;
+  font-family: var(--eis-font-display);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.score-strong {
+  background: rgba(57, 121, 185, 0.28);
+  color: #d6e8ff;
+}
+
+.score-possible {
+  background: rgba(255, 255, 255, 0.1);
+  color: #d5e2f2;
+}
+
+.score-low {
+  background: rgba(237, 38, 54, 0.16);
+  color: #ffb4ba;
+}
+
+.search {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 0 12px;
+  border-radius: 14px;
+  background: #fff;
+  color: var(--eis-blue);
+}
+
+.search input {
+  flex: 1;
+  min-width: 0;
+  height: 44px;
+  border: 0;
+  background: transparent;
+  color: var(--eis-ink);
+  font: 500 16px/1.2 var(--eis-font-body);
+  outline: none;
+}
+
+.filter-row {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+}
+
+.filter-row .choice {
+  flex: 0 0 auto;
+}
+
+.scope {
+  margin: 8px 0 0;
+  padding-left: 18px;
+  color: var(--eis-muted);
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.factor {
+  margin-top: 12px;
+}
+
+.factor p {
+  margin-top: 2px;
+}
+
+.meter {
+  height: 4px;
+  margin-top: 6px;
+  border-radius: 99px;
+  background: rgba(255, 255, 255, 0.12);
+  overflow: hidden;
+}
+
+.meter span {
+  display: block;
+  height: 100%;
+  background: var(--eis-accent);
+}
+
+.empty-state h2 {
+  font-family: var(--eis-font-display);
+  font-size: 16px;
+}
+
+.project-header {
+  align-items: center;
+  display: grid;
+  grid-template-columns: 44px 1fr;
+  gap: 10px;
+}
+
+.project-header .icon-btn {
+  transform: rotate(180deg);
+}
+
+.project-summary {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.project-summary strong {
+  font-family: var(--eis-font-display);
+  font-size: 28px;
+}
+
+.project-summary span {
+  color: #b7c4d6;
+  font-size: 13px;
+}
+
+.project-card,
+.milestone-card,
+.report-card {
+  width: 100%;
+  text-align: left;
+  color: inherit;
+  cursor: pointer;
+}
+
+.project-card h2,
+.milestone-card h3,
+.report-card h3 {
+  margin: 5px 0 3px;
+  font-family: var(--eis-font-display);
+  font-size: 16px;
+}
+
+.project-card [data-location],
+.milestone-card > p,
+.report-card > p {
+  color: #b7c4d6;
+  font-size: 12px;
+}
+
+.project-status,
+.milestone-status {
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: rgba(57, 121, 185, 0.28);
+  color: #d6e8ff;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.project-progress {
+  height: 6px;
+  margin-top: 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.12);
+  overflow: hidden;
+}
+
+.project-progress span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--eis-accent);
+}
+
+.project-progress-copy {
+  margin-top: 5px;
+  color: #b7c4d6;
+  font-size: 11px;
+}
+
+.project-overview {
+  display: grid;
+  gap: 8px;
+}
+
+.project-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  color: #c5ddf8;
+  font-size: 12px;
+}
+
+.milestone-card {
+  cursor: default;
+}
+
+.milestone-card .btn {
+  margin-top: 12px;
+}
+
+.project-update-form,
+.progress-report-form {
+  display: grid;
+  gap: 10px;
+}
+
+.project-update-form label,
+.progress-report-form > label {
+  color: #d5e2f2;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.project-update-form input,
+.progress-report-form > input {
+  width: 100%;
+  min-height: 48px;
+  padding: 0 12px;
+  border: 0;
+  border-radius: 12px;
+  background: #fff;
+  color: var(--eis-ink);
+  font: inherit;
+}
+
+.progress-report-form .field-control {
+  background: #fff;
+}
+
+.progress-report-form .field-textarea {
+  min-height: 90px;
+  padding: 10px 0;
+  resize: vertical;
+}

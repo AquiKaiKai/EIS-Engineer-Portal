@@ -1,0 +1,121 @@
+.login {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  background: var(--eis-deep) url("../assets/images/hero.jpg") center 18% / cover no-repeat;
+}
+
+.login-hero {
+  position: relative;
+  flex: 0 0 auto;
+  min-height: 148px;
+  padding: 18px 20px 30px;
+  display: flex;
+  align-items: flex-end;
+}
+
+.login-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(3, 19, 45, 0.28) 0%, rgba(3, 19, 45, 0.18) 40%, rgba(3, 19, 45, 0.96) 100%);
+}
+
+.brand-lockup {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand-lockup .logo-mark {
+  width: 52px;
+  height: 52px;
+}
+
+.brand-kicker {
+  font-family: var(--eis-font-display);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.brand-name {
+  font-family: var(--eis-font-display);
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+}
+
+.login-sheet {
+  position: relative;
+  flex: 1;
+  margin-top: -18px;
+  padding: 18px 18px 18px;
+  border-radius: 28px 28px 0 0;
+}
+
+.sheet-title {
+  font-family: var(--eis-font-display);
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+}
+
+.sheet-copy {
+  margin: 4px 0 12px;
+  color: var(--eis-muted);
+  font-size: 14px;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.login-form .btn-primary {
+  margin-top: 6px;
+}
+
+.account-line {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+  margin-top: 4px;
+  color: var(--eis-muted);
+  font-size: 13px;
+}
+
+.demo-panel {
+  margin-top: 4px;
+  padding: 10px 12px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.demo-panel p {
+  color: var(--eis-muted);
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+.demo-panel strong {
+  display: block;
+  margin-top: 2px;
+  color: var(--eis-white);
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.demo-panel .btn {
+  margin-top: 10px;
+  min-height: 44px;
+}

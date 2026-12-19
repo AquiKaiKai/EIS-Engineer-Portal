@@ -1,0 +1,254 @@
+#eis-app {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  color: var(--eis-white);
+  font-family: var(--eis-font-body);
+  font-size: 15px;
+  line-height: 1.5;
+  background: var(--eis-deep);
+}
+
+#eis-app *,
+#eis-app *::before,
+#eis-app *::after {
+  box-sizing: border-box;
+}
+
+#eis-app button,
+#eis-app input,
+#eis-app select,
+#eis-app textarea {
+  font-family: inherit;
+}
+
+#eis-app h1,
+#eis-app h2,
+#eis-app p {
+  margin: 0;
+}
+
+.stage {
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  background: var(--eis-deep);
+}
+
+.device {
+  position: relative;
+  width: 100%;
+  max-width: 430px;
+  height: 100%;
+  background: var(--eis-navy);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+#screen-root {
+  flex: 1;
+  min-height: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.screen {
+  min-height: 100%;
+  animation: screen-in 280ms var(--eis-ease);
+}
+
+.screen-pad {
+  padding-bottom: calc(var(--eis-nav-h) + 12px);
+}
+
+@keyframes screen-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.splash {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--eis-deep);
+}
+
+.splash-media,
+.splash-shade {
+  position: absolute;
+  inset: 0;
+}
+
+.splash-media {
+  background:
+    linear-gradient(180deg, rgba(3, 19, 45, 0.2), rgba(3, 19, 45, 0.2)),
+    url("../assets/images/hero.jpg") center 30% / cover no-repeat;
+  transform: scale(1.08);
+  animation: drift 7s var(--eis-ease) forwards;
+}
+
+.splash-shade {
+  background:
+    linear-gradient(180deg, rgba(3, 19, 45, 0.45) 0%, rgba(3, 19, 45, 0.18) 28%, rgba(3, 19, 45, 0.72) 62%, rgba(3, 19, 45, 0.94) 100%);
+}
+
+@keyframes drift {
+  to {
+    transform: scale(1);
+  }
+}
+
+.splash-center,
+.splash-foot,
+.skip-btn {
+  position: relative;
+  z-index: 1;
+}
+
+.splash-center {
+  margin-top: auto;
+  padding: 0 24px 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.logo-mark {
+  width: 56px;
+  height: 56px;
+  display: block;
+  filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.35));
+}
+
+.splash h1 {
+  font-family: var(--eis-font-display);
+  font-weight: 800;
+  font-size: 58px;
+  letter-spacing: -0.04em;
+  line-height: 0.9;
+}
+
+.brand-sub {
+  font-family: var(--eis-font-display);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  color: rgba(255, 255, 255, 0.86);
+}
+
+.portal-label {
+  margin-top: 2px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.accent-rule {
+  width: 36px;
+  height: 3px;
+  border-radius: 3px;
+  background: var(--eis-red);
+  margin: 4px 0;
+}
+
+.splash-foot {
+  padding: 0 24px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.tagline {
+  max-width: 18rem;
+  font-size: 15px;
+  line-height: 1.45;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.skip-btn {
+  position: absolute;
+  top: max(14px, env(safe-area-inset-top));
+  right: 14px;
+  z-index: 2;
+  min-height: 44px;
+  padding: 0 16px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.32);
+  background: rgba(3, 19, 45, 0.4);
+  color: var(--eis-white);
+  font-size: 13px;
+  font-weight: 600;
+  backdrop-filter: blur(10px);
+}
+
+.home {
+  background:
+    linear-gradient(var(--eis-accent), var(--eis-accent)) top / 100% 3px no-repeat,
+    var(--eis-navy);
+  padding: 22px 16px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.home-lead {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding-top: 4px;
+}
+
+.home-lead h1 {
+  font-family: var(--eis-font-display);
+  font-size: 26px;
+  line-height: 1.15;
+  font-weight: 700;
+}
+
+.home-lead p,
+.card p,
+.verify-banner p {
+  color: var(--eis-muted);
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .screen,
+  .splash-media,
+  .loader-bar,
+  .toast {
+    animation: none !important;
+  }
+
+  .loader-bar {
+    width: 70%;
+  }
+}
